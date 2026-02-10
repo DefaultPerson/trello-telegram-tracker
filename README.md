@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="assets/telegram-report.svg" alt="Trello Bot" width="400"/>
+  <img src="assets/telegram-report.png" alt="Trello Bot" width="400"/>
   <br>
   🤖 Trello Telegram Tracker Bot
 </h1>
