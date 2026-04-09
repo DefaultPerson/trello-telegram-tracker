@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" font-family="-apple-system,'Segoe UI',system-ui,sans-serif">
+  <defs>
+    <style>
+      .t{fill:#fff;font-size:15px}
+      .b{font-weight:700}
+      .m{fill:#6d7883;font-size:12px}
+      .l{fill:#64b5f6}
+      .n{fill:#5eb5f7;font-weight:700;font-size:15px}
+    </style>
+  </defs>
+
+  <!-- Chat background -->
+  <rect width="800" height="520" fill="#0e1621"/>
+
+  <!-- Header bar -->
+  <rect width="800" height="56" fill="#17212b"/>
+  <circle cx="40" cy="28" r="18" fill="#3498db"/>
+  <text x="40" y="33" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">T</text>
+  <text x="68" y="26" class="t b">TrelloBot</text>
+  <rect x="137" y="15" rx="3" ry="3" width="26" height="15" fill="#3498db"/>
+  <text x="150" y="26" text-anchor="middle" fill="#fff" font-size="10" font-weight="700">bot</text>
+  <text x="68" y="44" class="m">bot</text>
+  <g fill="#6d7883">
+    <circle cx="760" cy="28" r="2"/>
+    <circle cx="760" cy="22" r="2"/>
+    <circle cx="760" cy="34" r="2"/>
+  </g>
+
+  <!-- Pinned banner -->
+  <rect y="56" width="800" height="28" fill="#1d2b3a"/>
+  <text x="20" y="74" class="m">📌 TrelloBot pinned "Daily Trello Report"</text>
+
+  <!-- Avatar next to bubble -->
+  <circle cx="40" cy="440" r="18" fill="#3498db"/>
+  <text x="40" y="445" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">T</text>
+
+  <!-- Message bubble -->
+  <rect x="68" y="104" rx="12" ry="12" width="660" height="354" fill="#182533"/>
+
+  <!-- Bubble content -->
+  <text x="84" y="128" class="n">TrelloBot</text>
+  <rect x="153" y="117" rx="3" ry="3" width="26" height="15" fill="#3498db"/>
+  <text x="166" y="128" text-anchor="middle" fill="#fff" font-size="10" font-weight="700">bot</text>
+
+  <text x="84" y="156" class="t b">📊 Daily Trello Report</text>
+
+  <text x="84" y="186" class="t b">🗂️ Project Alpha</text>
+  <text x="84" y="210" class="t b">⏰ Overdue cards (3):</text>
+  <text x="84" y="232" class="t">• 🐌 <tspan class="l" text-decoration="underline">Fix authentication bug</tspan> — <tspan class="l">@alice</tspan></text>
+  <text x="84" y="252" class="t">• <tspan class="l" text-decoration="underline">Update API documentation</tspan> — <tspan class="l">@bob</tspan></text>
+  <text x="84" y="272" class="t">• <tspan class="l" text-decoration="underline">Database migration script</tspan> — <tspan class="l">@charlie</tspan></text>
+
+  <text x="84" y="302" class="t b">🔄 Current (2):</text>
+  <text x="84" y="324" class="t">• <tspan class="l" text-decoration="underline">Implement user dashboard</tspan> — <tspan class="l">@alice</tspan></text>
+  <text x="84" y="344" class="t">• <tspan class="l" text-decoration="underline">Setup CI/CD pipeline</tspan> — <tspan class="l">@dave</tspan></text>
+
+  <text x="84" y="374" class="t b">📈 Summary:</text>
+  <text x="84" y="394" class="t">• Overdue: 3</text>
+  <text x="220" y="394" class="t">• Current: 2</text>
+
+  <text x="84" y="422" class="l" text-decoration="underline">📎 Previous report</text>
+  <text x="712" y="448" text-anchor="end" class="m">08:00</text>
+
+  <!-- Input bar -->
+  <rect y="472" width="800" height="48" fill="#17212b"/>
+  <!-- paperclip -->
+  <path d="M22 488 l10 -10 a5 5 0 0 1 7 7 l-12 12 a3 3 0 0 1 -4 -4 l10 -10" stroke="#6d7883" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+  <text x="50" y="502" class="m">Message</text>
+  <!-- emoji smile -->
+  <circle cx="720" cy="496" r="10" stroke="#6d7883" stroke-width="1.6" fill="none"/>
+  <circle cx="716" cy="493" r="1.3" fill="#6d7883"/>
+  <circle cx="724" cy="493" r="1.3" fill="#6d7883"/>
+  <path d="M715 499 q5 4 10 0" stroke="#6d7883" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+  <!-- microphone -->
+  <rect x="762" y="484" width="8" height="14" rx="4" fill="none" stroke="#6d7883" stroke-width="1.6"/>
+  <path d="M757 494 a9 9 0 0 0 18 0" stroke="#6d7883" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+  <line x1="766" y1="504" x2="766" y2="510" stroke="#6d7883" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="762" y1="510" x2="770" y2="510" stroke="#6d7883" stroke-width="1.6" stroke-linecap="round"/>
+</svg>
