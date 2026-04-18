@@ -1,8 +1,4 @@
-<h1 align="center">
-  <img src="assets/header.svg" alt="Trello Telegram Tracker" width="700"/>
-  <br>
-  🤖 Trello Telegram Tracker Bot
-</h1>
+<h1 align="center">🤖 Trello Telegram Tracker Bot</h1>
 
 <p align="center">
   <strong>A powerful Telegram bot for monitoring Trello boards with automated reports and real-time notifications</strong>
